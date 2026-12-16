@@ -57,11 +57,26 @@ try {
       assert.equal(await page.locator("h1").count(), 1, `${href}: exactly one H1`);
       await page.waitForTimeout(80);
 
-      const desktop = await page.evaluate(() => ({
-        width: document.documentElement.clientWidth,
-        scrollWidth: document.documentElement.scrollWidth
-      }));
-      assert.ok(desktop.scrollWidth <= desktop.width + 1, `${href}: desktop horizontal overflow ${desktop.scrollWidth}/${desktop.width}`);
+      const desktop = await page.evaluate(() => {
+        const width = document.documentElement.clientWidth;
+        const offenders = [...document.querySelectorAll("body *")].map((el) => {
+          const rect = el.getBoundingClientRect();
+          const style = getComputedStyle(el);
+          return {
+            tag: el.tagName.toLowerCase(),
+            id: el.id || null,
+            className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
+            left: Math.round(rect.left),
+            right: Math.round(rect.right),
+            width: Math.round(rect.width),
+            minWidth: style.minWidth,
+            overflowX: style.overflowX
+          };
+        }).filter((el) => el.right > width + 1 || el.left < -1)
+          .sort((a, b) => b.right - a.right).slice(0, 12);
+        return { width, scrollWidth: document.documentElement.scrollWidth, offenders };
+      });
+      assert.ok(desktop.scrollWidth <= desktop.width + 1, `${href}: desktop horizontal overflow ${desktop.scrollWidth}/${desktop.width}; offenders: ${JSON.stringify(desktop.offenders)}`);
       assert.deepEqual(pageErrors, [], `${href}: uncaught browser errors`);
       assert.deepEqual(badLocalResponses, [], `${href}: failed local resources`);
 
@@ -69,17 +84,25 @@ try {
         .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
         .analyze();
       const critical = axe.violations.filter((v) => v.impact === "critical");
-      results.push({
+      const pageResult = {
         href,
         status: "passed",
         accessibility: axe.violations.map((v) => ({
-          id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.length
+          id: v.id, impact: v.impact, help: v.help,
+          nodes: v.nodes.map((node) => ({
+            target: node.target,
+            html: node.html.slice(0, 500),
+            summary: node.failureSummary?.slice(0, 1200) || null
+          }))
         }))
-      });
+      };
+      results.push(pageResult);
       assert.equal(critical.length, 0, `${href}: critical accessibility violations: ${critical.map((v) => v.id).join(", ")}`);
     } catch (error) {
       failures.push({ href, error: error.message });
-      results.push({ href, status: "failed", error: error.message });
+      const existing = results.find((item) => item.href === href);
+      if (existing) { existing.status = "failed"; existing.error = error.message; }
+      else results.push({ href, status: "failed", error: error.message });
     } finally {
       await page.close();
     }
@@ -92,13 +115,28 @@ try {
       await page.setViewportSize({ width, height: 900 });
       try {
         await page.goto(`${ORIGIN}/${href}`, { waitUntil: "networkidle", timeout: 12000 });
-        const dimensions = await page.evaluate(() => ({
-          width: document.documentElement.clientWidth,
-          scrollWidth: document.documentElement.scrollWidth
-        }));
+        const dimensions = await page.evaluate(() => {
+          const width = document.documentElement.clientWidth;
+          const offenders = [...document.querySelectorAll("body *")].map((el) => {
+            const rect = el.getBoundingClientRect();
+            const style = getComputedStyle(el);
+            return {
+              tag: el.tagName.toLowerCase(),
+              id: el.id || null,
+              className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
+              left: Math.round(rect.left),
+              right: Math.round(rect.right),
+              width: Math.round(rect.width),
+              minWidth: style.minWidth,
+              overflowX: style.overflowX
+            };
+          }).filter((el) => el.right > width + 1 || el.left < -1)
+            .sort((a, b) => b.right - a.right).slice(0, 12);
+          return { width, scrollWidth: document.documentElement.scrollWidth, offenders };
+        });
         assert.ok(
           dimensions.scrollWidth <= dimensions.width + 1,
-          `${href} at ${width}px has horizontal overflow: ${dimensions.scrollWidth}px`
+          `${href} at ${width}px has horizontal overflow: ${dimensions.scrollWidth}px; offenders: ${JSON.stringify(dimensions.offenders)}`
         );
       } catch (error) {
         failures.push({ href, viewport: width, error: error.message });
