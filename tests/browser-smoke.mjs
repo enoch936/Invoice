@@ -88,7 +88,8 @@ try {
   // Check key workspaces at common mobile widths, not just desktop.
   for (const href of ["index.html", "directory.html", "invoice.html", "quote.html", "math.html", "chart.html"]) {
     for (const width of [320, 375, 768]) {
-      const page = await context.newPage({ viewport: { width, height: 900 } });
+      const page = await context.newPage();
+      await page.setViewportSize({ width, height: 900 });
       try {
         await page.goto(`${ORIGIN}/${href}`, { waitUntil: "networkidle", timeout: 12000 });
         const dimensions = await page.evaluate(() => ({

@@ -136,3 +136,17 @@ Run tests with `node tests/quant.test.mjs` (or `node tools/verify.mjs` for the f
 ## License
 
 No license has been granted yet. Add an explicit license before accepting external contributions or permitting reuse.
+
+## Browser quality gates
+
+The browser audit runs separately from the zero-dependency static verification:
+
+```bash
+npm install --no-save playwright @axe-core/playwright
+npx playwright install chromium
+npm run test:browser
+```
+
+It opens every registered tool page in Chromium, checks HTTP responses, uncaught page errors, local resource failures and desktop horizontal overflow, then runs axe-core WCAG 2.1 A/AA checks. Critical accessibility findings fail the job; all findings are retained in the `browser-audit.json` artifact for prioritised remediation. The homepage, directory, invoice, quotation, math and chart workspaces also receive 320px, 375px and 768px overflow checks.
+
+Third-party network requests are blocked during the audit so tests remain deterministic and do not depend on live market feeds, analytics, ad networks or external fonts. This test suite does not replace manual screen-reader, real-device, print/PDF or cross-browser acceptance testing.
