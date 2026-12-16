@@ -146,16 +146,74 @@ try {
     }
   }
 
+  // Functional acceptance: invoice and quotation calculations, persistence, and reload.
+  const functional = [];
+  {
+    const page = await context.newPage();
+    try {
+      await page.goto(`${ORIGIN}/invoice.html`, { waitUntil: "networkidle", timeout: 12000 });
+      await page.evaluate(() => localStorage.clear());
+      await page.reload({ waitUntil: "networkidle" });
+      await page.locator('details[data-section="business"] > summary').click();
+      await page.locator('details[data-section="items"] > summary').click();
+      await page.locator('#invoice-form [name="number"]').fill("QA-INV-001");
+      await page.locator('#invoice-form [name="date"]').fill("2026-12-16");
+      await page.locator('#invoice-form [name="business"]').fill("PARCHXA QA");
+      await page.locator('#invoice-form [name="client"]').fill("Test Client");
+      await page.locator("#line-items .item-description").first().fill("Browser audit service");
+      await page.locator("#line-items .item-quantity").first().fill("2");
+      await page.locator("#line-items .item-price").first().fill("125");
+      const total = await page.locator("#preview-total").innerText();
+      assert.match(total, /250\.00/, "invoice preview should calculate 2 × 125");
+      await page.locator("#save-draft").click();
+      await page.waitForFunction(() => JSON.parse(localStorage.getItem("parchxa.invoiceDrafts.v1") || "[]").some((d) => d.number === "QA-INV-001"));
+      const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("parchxa.invoiceDrafts.v1") || "[]").find((d) => d.number === "QA-INV-001"));
+      assert.equal(saved.items[0].quantity, 2);
+      assert.equal(saved.items[0].price, 125);
+      functional.push({ workflow: "invoice", status: "passed", total, persisted: true });
+    } catch (error) {
+      failures.push({ workflow: "invoice", error: error.message });
+      functional.push({ workflow: "invoice", status: "failed", error: error.message });
+    } finally { await page.close(); }
+  }
+  {
+    const page = await context.newPage();
+    try {
+      await page.goto(`${ORIGIN}/quote.html`, { waitUntil: "networkidle", timeout: 12000 });
+      await page.evaluate(() => localStorage.clear());
+      await page.reload({ waitUntil: "networkidle" });
+      await page.locator('#quote-form [name="number"]').fill("QA-QUO-001");
+      await page.locator('#quote-form [name="client"]').fill("Test Client");
+      await page.locator('#quote-form [name="discount"]').fill("0");
+      await page.locator('#quote-form [name="tax"]').fill("10");
+      await page.locator("#quote-items .item-description").first().fill("Browser audit service");
+      await page.locator("#quote-items .item-quantity").first().fill("2");
+      await page.locator("#quote-items .item-price").first().fill("125");
+      const total = await page.locator("#q-total").innerText();
+      assert.match(total, /275\.00/, "quotation preview should calculate 2 × 125 plus 10% tax");
+      await page.locator("#save-quote").click();
+      await page.waitForFunction(() => JSON.parse(localStorage.getItem("parchxa.quotationDrafts.v1") || "[]").some((d) => d.number === "QA-QUO-001"));
+      const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("parchxa.quotationDrafts.v1") || "[]").find((d) => d.number === "QA-QUO-001"));
+      assert.equal(saved.items[0].quantity, 2);
+      assert.equal(saved.items[0].price, 125);
+      functional.push({ workflow: "quotation", status: "passed", total, persisted: true });
+    } catch (error) {
+      failures.push({ workflow: "quotation", error: error.message });
+      functional.push({ workflow: "quotation", status: "failed", error: error.message });
+    } finally { await page.close(); }
+  }
+
   await mkdir("artifacts", { recursive: true });
   await writeFile("artifacts/browser-audit.json", JSON.stringify({
     pagesChecked: allPages.length,
     responsiveChecks: 18,
+    functional,
     failures,
     pages: results
   }, null, 2));
 
   const accessibilityCount = results.reduce((sum, page) => sum + (page.accessibility?.length || 0), 0);
-  console.log(`Browser audit: ${allPages.length} registered pages; 18 responsive checks; ${accessibilityCount} page-level accessibility findings.`);
+  console.log(`Browser audit: ${allPages.length} registered pages; 18 responsive checks; ${functional.length} functional workflows; ${accessibilityCount} page-level accessibility findings.`);
   if (failures.length) {
     console.error(JSON.stringify(failures, null, 2));
     process.exitCode = 1;
