@@ -57,26 +57,31 @@ try {
       assert.equal(await page.locator("h1").count(), 1, `${href}: exactly one H1`);
       await page.waitForTimeout(80);
 
-      const desktop = await page.evaluate(() => {
-        const width = document.documentElement.clientWidth;
-        const offenders = [...document.querySelectorAll("body *")].map((el) => {
-          const rect = el.getBoundingClientRect();
-          const style = getComputedStyle(el);
-          return {
-            tag: el.tagName.toLowerCase(),
-            id: el.id || null,
-            className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
-            left: Math.round(rect.left),
-            right: Math.round(rect.right),
-            width: Math.round(rect.width),
-            minWidth: style.minWidth,
-            overflowX: style.overflowX
-          };
-        }).filter((el) => el.right > width + 1 || el.left < -1)
-          .sort((a, b) => b.right - a.right).slice(0, 12);
-        return { width, scrollWidth: document.documentElement.scrollWidth, offenders };
-      });
-      assert.ok(desktop.scrollWidth <= desktop.width + 1, `${href}: desktop horizontal overflow ${desktop.scrollWidth}/${desktop.width}; offenders: ${JSON.stringify(desktop.offenders)}`);
+      const desktop = await page.evaluate(() => ({
+        width: document.documentElement.clientWidth,
+        scrollWidth: document.documentElement.scrollWidth
+      }));
+      if (desktop.scrollWidth > desktop.width + 1) {
+        desktop.offenders = await page.evaluate(() => {
+          const width = document.documentElement.clientWidth;
+          return [...document.querySelectorAll("body *")].map((el) => {
+            const rect = el.getBoundingClientRect();
+            const style = getComputedStyle(el);
+            return {
+              tag: el.tagName.toLowerCase(),
+              id: el.id || null,
+              className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
+              left: Math.round(rect.left),
+              right: Math.round(rect.right),
+              width: Math.round(rect.width),
+              minWidth: style.minWidth,
+              overflowX: style.overflowX
+            };
+          }).filter((el) => el.right > width + 1 || el.left < -1)
+            .sort((a, b) => b.right - a.right).slice(0, 12);
+        });
+      }
+      assert.ok(desktop.scrollWidth <= desktop.width + 1, `${href}: desktop horizontal overflow ${desktop.scrollWidth}/${desktop.width}; offenders: ${JSON.stringify(desktop.offenders || [])}`);
       assert.deepEqual(pageErrors, [], `${href}: uncaught browser errors`);
       assert.deepEqual(badLocalResponses, [], `${href}: failed local resources`);
 
@@ -115,25 +120,30 @@ try {
       await page.setViewportSize({ width, height: 900 });
       try {
         await page.goto(`${ORIGIN}/${href}`, { waitUntil: "networkidle", timeout: 12000 });
-        const dimensions = await page.evaluate(() => {
-          const width = document.documentElement.clientWidth;
-          const offenders = [...document.querySelectorAll("body *")].map((el) => {
-            const rect = el.getBoundingClientRect();
-            const style = getComputedStyle(el);
-            return {
-              tag: el.tagName.toLowerCase(),
-              id: el.id || null,
-              className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
-              left: Math.round(rect.left),
-              right: Math.round(rect.right),
-              width: Math.round(rect.width),
-              minWidth: style.minWidth,
-              overflowX: style.overflowX
-            };
-          }).filter((el) => el.right > width + 1 || el.left < -1)
-            .sort((a, b) => b.right - a.right).slice(0, 12);
-          return { width, scrollWidth: document.documentElement.scrollWidth, offenders };
-        });
+        const dimensions = await page.evaluate(() => ({
+          width: document.documentElement.clientWidth,
+          scrollWidth: document.documentElement.scrollWidth
+        }));
+        if (dimensions.scrollWidth > dimensions.width + 1) {
+          dimensions.offenders = await page.evaluate(() => {
+            const width = document.documentElement.clientWidth;
+            return [...document.querySelectorAll("body *")].map((el) => {
+              const rect = el.getBoundingClientRect();
+              const style = getComputedStyle(el);
+              return {
+                tag: el.tagName.toLowerCase(),
+                id: el.id || null,
+                className: typeof el.className === "string" ? el.className.slice(0, 120) : null,
+                left: Math.round(rect.left),
+                right: Math.round(rect.right),
+                width: Math.round(rect.width),
+                minWidth: style.minWidth,
+                overflowX: style.overflowX
+              };
+            }).filter((el) => el.right > width + 1 || el.left < -1)
+              .sort((a, b) => b.right - a.right).slice(0, 12);
+          });
+        }
         assert.ok(
           dimensions.scrollWidth <= dimensions.width + 1,
           `${href} at ${width}px has horizontal overflow: ${dimensions.scrollWidth}px; offenders: ${JSON.stringify(dimensions.offenders)}`
