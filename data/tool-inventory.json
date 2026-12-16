@@ -1,0 +1,5505 @@
+{
+  "generatedAt": "2026-12-16T09:43:29.750Z",
+  "summary": {
+    "total": 161,
+    "calculators": 68,
+    "apps": 14,
+    "variants": 79,
+    "byCategory": {
+      "general": 65,
+      "business": 19,
+      "finance": 34,
+      "trading": 24,
+      "math": 10,
+      "monetization": 9
+    },
+    "byType": {
+      "hub": 5,
+      "app": 9,
+      "calculator": 68,
+      "currency-pair": 56,
+      "salary": 11,
+      "crypto": 12
+    },
+    "byFamily": {
+      "convert": 56,
+      "rates": 11,
+      "crypto-profit": 12
+    }
+  },
+  "tools": [
+    {
+      "position": 1,
+      "id": "directory",
+      "title": "Tool directory",
+      "href": "directory.html",
+      "type": "hub",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Browse and search every calculator and tool on PARCHXA, filtered by category, type and view.",
+      "tags": [
+        "directory",
+        "index",
+        "all tools",
+        "browse",
+        "catalog",
+        "search"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 2,
+      "id": "calculators",
+      "title": "Freelance calculators",
+      "href": "calculators.html",
+      "type": "hub",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Hourly rate, project quote and profit calculators for freelancers and contractors.",
+      "tags": [
+        "freelance",
+        "rate",
+        "quote",
+        "profit",
+        "contractor"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 3,
+      "id": "invoice",
+      "title": "Invoice builder",
+      "href": "invoice.html",
+      "type": "app",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Create, save and print a professional freelance invoice — free and fully private.",
+      "tags": [
+        "invoice",
+        "billing",
+        "bill",
+        "receipt",
+        "pdf",
+        "print",
+        "freelance"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 4,
+      "id": "quote",
+      "title": "Quotation builder",
+      "href": "quote.html",
+      "type": "app",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Prepare a professional quotation with editable items, an expiry date and print-to-PDF output.",
+      "tags": [
+        "quote",
+        "quotation",
+        "estimate",
+        "proposal",
+        "proposal builder",
+        "freelance"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 5,
+      "id": "money",
+      "title": "Money planner",
+      "href": "money.html",
+      "type": "app",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Tax set-aside, compound growth and retainer-vs-hourly planning for independent work.",
+      "tags": [
+        "money",
+        "tax",
+        "set aside",
+        "growth",
+        "retainer",
+        "savings",
+        "planner"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 6,
+      "id": "trading",
+      "title": "Trading risk tools",
+      "href": "trading.html",
+      "type": "app",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Position size, liquidation price, expectancy, Kelly and Monte Carlo risk-of-ruin calculators.",
+      "tags": [
+        "trading",
+        "risk",
+        "position size",
+        "liquidation",
+        "kelly",
+        "monte carlo",
+        "expectancy"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 7,
+      "id": "chart",
+      "title": "Crypto chart & backtester",
+      "href": "chart.html",
+      "type": "app",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Interactive crypto candlestick chart with EMA and RSI, signal markers and a fee-aware backtester.",
+      "tags": [
+        "chart",
+        "candlestick",
+        "ema",
+        "rsi",
+        "backtest",
+        "signals",
+        "crypto"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 8,
+      "id": "terminal",
+      "title": "Charting terminal",
+      "href": "terminal.html",
+      "type": "app",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "In-browser terminal with real-time crypto and forex candles, indicators and drawing tools.",
+      "tags": [
+        "terminal",
+        "chart",
+        "forex",
+        "crypto",
+        "indicators",
+        "drawing",
+        "alerts"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 9,
+      "id": "profit",
+      "title": "Crypto profit calculators",
+      "href": "profit.html",
+      "type": "hub",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Per-coin profit, fee and break-even calculators for Bitcoin, Ethereum, Solana and more.",
+      "tags": [
+        "crypto",
+        "profit",
+        "bitcoin",
+        "ethereum",
+        "solana",
+        "fees",
+        "break-even"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 10,
+      "id": "convert",
+      "title": "Currency converters",
+      "href": "convert.html",
+      "type": "hub",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert between USD, EUR, GBP, ETB, KES, NGN, ZAR and INR with indicative mid-market rates.",
+      "tags": [
+        "currency",
+        "convert",
+        "exchange rate",
+        "forex",
+        "usd",
+        "eur",
+        "gbp",
+        "etb",
+        "kes",
+        "ngn",
+        "zar",
+        "inr"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 11,
+      "id": "rates",
+      "title": "Hourly to salary calculators",
+      "href": "rates.html",
+      "type": "hub",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Turn an hourly rate into weekly, monthly and annual pay across 11 currencies.",
+      "tags": [
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "rates"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 12,
+      "id": "math",
+      "title": "Math workspace",
+      "href": "math.html",
+      "type": "app",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Scientific calculator, graphing, equation solvers, statistics, matrices and unit converters.",
+      "tags": [
+        "math",
+        "scientific calculator",
+        "graph",
+        "plot",
+        "statistics",
+        "matrix",
+        "algebra",
+        "equation"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 13,
+      "id": "student",
+      "title": "GPA & grade planner",
+      "href": "student.html",
+      "type": "app",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Add courses, calculate your GPA on a 4.0 scale and see the GPA you need next term.",
+      "tags": [
+        "gpa",
+        "grade",
+        "student",
+        "school",
+        "college",
+        "university",
+        "planner"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 14,
+      "id": "memorial",
+      "title": "Memorial page builder",
+      "href": "memorial.html",
+      "type": "app",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Create a simple, shareable memorial page with a candle animation and a downloadable share card.",
+      "tags": [
+        "memorial",
+        "remembrance",
+        "tribute",
+        "candle",
+        "share card"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 15,
+      "id": "compound-interest",
+      "title": "Compound interest calculator",
+      "href": "compound-interest.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Project how a lump sum and regular contributions grow with compound interest, and see the year-by-year balance.",
+      "tags": [
+        "savings",
+        "investing",
+        "interest"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "FV = P(1 + r/n)^(n t) + PMT × [((1 + r/n)^(n t) − 1) / (r/n)]",
+      "inputs": [
+        {
+          "key": "principal",
+          "label": "Starting amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 1000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "contribution",
+          "label": "Contribution each period",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 5,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Years",
+          "type": "number",
+          "unit": null,
+          "default": 10,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "compounding",
+          "label": "Compounding",
+          "type": "select",
+          "unit": null,
+          "default": "monthly",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "timing",
+          "label": "Contributions made at",
+          "type": "select",
+          "unit": null,
+          "default": "end",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "id": "simple-interest",
+      "title": "Simple interest calculator",
+      "href": "simple-interest.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Work out simple interest on a principal amount and see the total interest and final balance.",
+      "tags": [
+        "interest",
+        "savings",
+        "loans"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "I = P × r × t",
+      "inputs": [
+        {
+          "key": "principal",
+          "label": "Principal",
+          "type": "number",
+          "unit": "currency",
+          "default": 5000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 6,
+          "min": 0,
+          "max": 200
+        },
+        {
+          "key": "years",
+          "label": "Time",
+          "type": "number",
+          "unit": "number",
+          "default": 3,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "unit",
+          "label": "Time unit",
+          "type": "select",
+          "unit": null,
+          "default": "years",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "id": "savings-goal",
+      "title": "Savings goal calculator",
+      "href": "savings-goal.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Find out how long it takes to reach a savings target with a regular monthly deposit and a given interest rate.",
+      "tags": [
+        "savings",
+        "goals",
+        "planning"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Simulate each month: balance = balance × (1 + r/12) + deposit",
+      "inputs": [
+        {
+          "key": "goal",
+          "label": "Savings goal",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "current",
+          "label": "Already saved",
+          "type": "number",
+          "unit": "currency",
+          "default": 2000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "monthly",
+          "label": "Monthly deposit",
+          "type": "number",
+          "unit": "currency",
+          "default": 300,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 3,
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "id": "loan-payment",
+      "title": "Loan payment calculator",
+      "href": "loan-payment.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Calculate the monthly payment on an amortising loan, plus the total interest and a year-by-year amortisation summary.",
+      "tags": [
+        "loans",
+        "amortization",
+        "debt"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "PMT = P × r / (1 − (1 + r)^−n)",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Loan amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 8,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 5,
+          "min": 0.1,
+          "max": 50
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "id": "mortgage-payment",
+      "title": "Mortgage payment calculator",
+      "href": "mortgage-payment.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Estimate the full monthly mortgage payment including principal, interest, property tax, insurance and HOA fees.",
+      "tags": [
+        "mortgage",
+        "home",
+        "loans"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Total = P&I + (value × tax%)/12 + insurance/12 + HOA",
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Home price",
+          "type": "number",
+          "unit": "currency",
+          "default": 300000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "down",
+          "label": "Down payment",
+          "type": "number",
+          "unit": "currency",
+          "default": 60000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 6.5,
+          "min": 0,
+          "max": 30
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 30,
+          "min": 1,
+          "max": 50
+        },
+        {
+          "key": "taxRate",
+          "label": "Property tax",
+          "type": "number",
+          "unit": "percent",
+          "default": 1.1,
+          "min": 0,
+          "max": 20
+        },
+        {
+          "key": "insurance",
+          "label": "Home insurance (per year)",
+          "type": "number",
+          "unit": "currency",
+          "default": 1200,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "hoa",
+          "label": "HOA / fees (per month)",
+          "type": "number",
+          "unit": "currency",
+          "default": 0,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "id": "credit-card-payoff",
+      "title": "Credit card payoff calculator",
+      "href": "credit-card-payoff.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "See how many months it takes to clear a credit card balance and how much interest you pay along the way.",
+      "tags": [
+        "debt",
+        "credit card",
+        "payoff"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Each month: balance = balance × (1 + APR/12) − payment",
+      "inputs": [
+        {
+          "key": "balance",
+          "label": "Card balance",
+          "type": "number",
+          "unit": "currency",
+          "default": 4000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "apr",
+          "label": "Annual percentage rate (APR)",
+          "type": "number",
+          "unit": "percent",
+          "default": 22,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "payment",
+          "label": "Monthly payment",
+          "type": "number",
+          "unit": "currency",
+          "default": 150,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "id": "debt-snowball",
+      "title": "Debt snowball calculator",
+      "href": "debt-snowball.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Order your debts smallest balance first, roll each cleared payment into the next, and see your debt-free date.",
+      "tags": [
+        "debt",
+        "payoff",
+        "snowball"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Pay minimums on all debts, throw the surplus at the smallest, then roll it forward.",
+      "inputs": [
+        {
+          "key": "debts",
+          "label": "Your debts",
+          "type": "text",
+          "unit": null,
+          "default": "Card, 800, 22, 40\nStore card, 1500, 19, 45\nCar loan, 6000, 7, 180",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "extra",
+          "label": "Extra payment each month",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "id": "debt-avalanche",
+      "title": "Debt avalanche calculator",
+      "href": "debt-avalanche.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Order your debts by interest rate, pay the highest first, and minimise the total interest you pay.",
+      "tags": [
+        "debt",
+        "payoff",
+        "avalanche"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Pay minimums on all debts, throw the surplus at the highest rate, then roll it forward.",
+      "inputs": [
+        {
+          "key": "debts",
+          "label": "Your debts",
+          "type": "text",
+          "unit": null,
+          "default": "Card, 800, 22, 40\nStore card, 1500, 19, 45\nCar loan, 6000, 7, 180",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "extra",
+          "label": "Extra payment each month",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "id": "roi",
+      "title": "ROI calculator",
+      "href": "roi.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Calculate return on investment, profit and annualised return from an initial amount and its final value.",
+      "tags": [
+        "investing",
+        "return",
+        "roi"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "ROI = (Final value − Cost) / Cost × 100",
+      "inputs": [
+        {
+          "key": "cost",
+          "label": "Amount invested",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "value",
+          "label": "Final value",
+          "type": "number",
+          "unit": "currency",
+          "default": 13500,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "years",
+          "label": "Holding period (years)",
+          "type": "number",
+          "unit": null,
+          "default": 3,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "id": "cagr",
+      "title": "CAGR calculator",
+      "href": "cagr.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Calculate the compound annual growth rate between a starting and ending value over a number of years.",
+      "tags": [
+        "investing",
+        "growth",
+        "return"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "CAGR = (Ending / Beginning)^(1 / years) − 1",
+      "inputs": [
+        {
+          "key": "begin",
+          "label": "Beginning value",
+          "type": "number",
+          "unit": null,
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "end",
+          "label": "Ending value",
+          "type": "number",
+          "unit": null,
+          "default": 18000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "years",
+          "label": "Number of years",
+          "type": "number",
+          "unit": null,
+          "default": 5,
+          "min": 0.1,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 25,
+      "id": "npv",
+      "title": "NPV and IRR calculator",
+      "href": "npv.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Discount a stream of cash flows to find net present value and the internal rate of return.",
+      "tags": [
+        "investing",
+        "valuation",
+        "npv",
+        "irr"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "NPV = Σ [ CFₜ / (1 + r)ᵗ ] − Initial",
+      "inputs": [
+        {
+          "key": "rate",
+          "label": "Discount rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 10,
+          "min": -50,
+          "max": 100
+        },
+        {
+          "key": "initial",
+          "label": "Initial investment (today)",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "flows",
+          "label": "Cash flows per year",
+          "type": "text",
+          "unit": null,
+          "default": "3000, 3200, 3400, 3600, 3800",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 26,
+      "id": "inflation",
+      "title": "Inflation calculator",
+      "href": "inflation.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "See how inflation changes the cost of something over time and what today's money will be worth in the future.",
+      "tags": [
+        "inflation",
+        "money",
+        "planning"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Future cost = Amount × (1 + i)^t   ·   Real value = Amount / (1 + i)^t",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Amount today",
+          "type": "number",
+          "unit": "currency",
+          "default": 1000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Average annual inflation",
+          "type": "number",
+          "unit": "percent",
+          "default": 3,
+          "min": -20,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Years",
+          "type": "number",
+          "unit": null,
+          "default": 10,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 27,
+      "id": "future-value",
+      "title": "Future value calculator",
+      "href": "future-value.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Find the future value of a lump sum given an interest rate, term and compounding frequency.",
+      "tags": [
+        "investing",
+        "time value of money"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "FV = PV × (1 + r/n)^(n t)",
+      "inputs": [
+        {
+          "key": "pv",
+          "label": "Present value",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 7,
+          "min": -50,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Years",
+          "type": "number",
+          "unit": null,
+          "default": 10,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "compound",
+          "label": "Compounding",
+          "type": "select",
+          "unit": null,
+          "default": "annually",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 28,
+      "id": "present-value",
+      "title": "Present value calculator",
+      "href": "present-value.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Discount a future amount back to today's value using an interest or discount rate.",
+      "tags": [
+        "investing",
+        "discounting",
+        "time value of money"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "PV = FV / (1 + r/n)^(n t)",
+      "inputs": [
+        {
+          "key": "fv",
+          "label": "Future value",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 7,
+          "min": -50,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Years",
+          "type": "number",
+          "unit": null,
+          "default": 10,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "compound",
+          "label": "Compounding",
+          "type": "select",
+          "unit": null,
+          "default": "annually",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 29,
+      "id": "dti",
+      "title": "Debt-to-income ratio calculator",
+      "href": "dti.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Calculate your debt-to-income ratio and see how lenders are likely to view it.",
+      "tags": [
+        "debt",
+        "mortgage",
+        "credit"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "DTI = (Total monthly debt payments / Gross monthly income) × 100",
+      "inputs": [
+        {
+          "key": "income",
+          "label": "Gross monthly income",
+          "type": "number",
+          "unit": "currency",
+          "default": 6000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "housing",
+          "label": "Housing payment",
+          "type": "number",
+          "unit": "currency",
+          "default": 1600,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "debts",
+          "label": "Other monthly debt payments",
+          "type": "number",
+          "unit": "currency",
+          "default": 700,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 30,
+      "id": "loan-payoff",
+      "title": "Loan payoff calculator",
+      "href": "loan-payoff.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "See how much time and interest extra monthly payments save on your loan.",
+      "tags": [
+        "loans",
+        "debt",
+        "extra payments"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Same amortisation, with payment = PMT + extra applied entirely to principal",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Loan amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 8,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 5,
+          "min": 0.1,
+          "max": 50
+        },
+        {
+          "key": "extra",
+          "label": "Extra each month",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 31,
+      "id": "amortization",
+      "title": "Amortization schedule calculator",
+      "href": "amortization.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Generate a full monthly amortization schedule showing interest, principal and balance for every payment.",
+      "tags": [
+        "loans",
+        "amortization",
+        "schedule"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Interest each month = balance × r/12; principal = payment − interest; balance ↓",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Loan amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 250000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Annual interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 6,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 30,
+          "min": 0.1,
+          "max": 50
+        },
+        {
+          "key": "extra",
+          "label": "Extra each month",
+          "type": "number",
+          "unit": "currency",
+          "default": 0,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 32,
+      "id": "apr",
+      "title": "APR calculator",
+      "href": "apr.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Estimate the annual percentage rate on a loan once arrangement fees are included.",
+      "tags": [
+        "loans",
+        "apr",
+        "fees"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "APR is the rate r where PV(payments at r) = amount − fees. Solved numerically.",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Loan amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Nominal interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 7,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 5,
+          "min": 0.1,
+          "max": 50
+        },
+        {
+          "key": "fees",
+          "label": "Upfront fees",
+          "type": "number",
+          "unit": "currency",
+          "default": 500,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 33,
+      "id": "loan-affordability",
+      "title": "Loan affordability calculator",
+      "href": "loan-affordability.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Work out the maximum loan you can afford from your income, debts, a target debt-to-income ratio, rate and term.",
+      "tags": [
+        "loans",
+        "mortgage",
+        "budget"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Max loan = PMT × (1 − (1 + r)^−n) / r",
+      "inputs": [
+        {
+          "key": "income",
+          "label": "Gross monthly income",
+          "type": "number",
+          "unit": "currency",
+          "default": 6000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "debts",
+          "label": "Existing monthly debt payments",
+          "type": "number",
+          "unit": "currency",
+          "default": 500,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "dti",
+          "label": "Target debt-to-income ratio",
+          "type": "number",
+          "unit": "percent",
+          "default": 36,
+          "min": 1,
+          "max": 60
+        },
+        {
+          "key": "rate",
+          "label": "Expected interest rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 7,
+          "min": 0,
+          "max": 40
+        },
+        {
+          "key": "years",
+          "label": "Term (years)",
+          "type": "number",
+          "unit": null,
+          "default": 25,
+          "min": 1,
+          "max": 50
+        }
+      ]
+    },
+    {
+      "position": 34,
+      "id": "emergency-fund",
+      "title": "Emergency fund calculator",
+      "href": "emergency-fund.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Work out how big your emergency fund should be and how long it takes to build.",
+      "tags": [
+        "savings",
+        "planning",
+        "safety net"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Target = Essential monthly expenses × Months of cover",
+      "inputs": [
+        {
+          "key": "expenses",
+          "label": "Essential monthly expenses",
+          "type": "number",
+          "unit": "currency",
+          "default": 2500,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "months",
+          "label": "Months of cover wanted",
+          "type": "number",
+          "unit": null,
+          "default": 6,
+          "min": 1,
+          "max": 24
+        },
+        {
+          "key": "saved",
+          "label": "Already saved",
+          "type": "number",
+          "unit": "currency",
+          "default": 1000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "monthly",
+          "label": "Monthly saving toward it",
+          "type": "number",
+          "unit": "currency",
+          "default": 400,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 35,
+      "id": "net-worth",
+      "title": "Net worth calculator",
+      "href": "net-worth.html",
+      "type": "calculator",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Add up your assets and liabilities to find your net worth and your debt-to-asset ratio.",
+      "tags": [
+        "net worth",
+        "assets",
+        "debt"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Net worth = Total assets − Total liabilities",
+      "inputs": [
+        {
+          "key": "assets",
+          "label": "Total assets",
+          "type": "number",
+          "unit": "currency",
+          "default": 50000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "liabilities",
+          "label": "Total liabilities",
+          "type": "number",
+          "unit": "currency",
+          "default": 20000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 36,
+      "id": "profit-margin",
+      "title": "Profit margin calculator",
+      "href": "profit-margin.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Work out gross profit, gross margin, net profit and net margin from revenue, cost of goods sold and your operating expenses.",
+      "tags": [
+        "margin",
+        "profit",
+        "revenue",
+        "pricing"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Gross margin = (Revenue − COGS) / Revenue × 100;  Net margin = (Revenue − COGS − OpEx) / Revenue × 100",
+      "inputs": [
+        {
+          "key": "revenue",
+          "label": "Revenue",
+          "type": "number",
+          "unit": "currency",
+          "default": 100000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "cogs",
+          "label": "Cost of goods sold (COGS)",
+          "type": "number",
+          "unit": "currency",
+          "default": 55000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "opex",
+          "label": "Operating expenses",
+          "type": "number",
+          "unit": "currency",
+          "default": 25000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 37,
+      "id": "markup",
+      "title": "Markup calculator",
+      "href": "markup.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Convert a product cost and selling price into the markup percentage on cost, the gross profit per unit and the profit margin on price.",
+      "tags": [
+        "pricing",
+        "margin",
+        "retail"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Markup % = (Price − Cost) / Cost × 100;  Margin % = (Price − Cost) / Price × 100",
+      "inputs": [
+        {
+          "key": "cost",
+          "label": "Unit cost",
+          "type": "number",
+          "unit": "currency",
+          "default": 40,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "price",
+          "label": "Selling price",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 38,
+      "id": "break-even",
+      "title": "Break-even calculator",
+      "href": "break-even.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Find the number of units and the revenue you need to cover fixed costs, given the price and variable cost of each unit you sell.",
+      "tags": [
+        "break-even",
+        "costs",
+        "sales"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Break-even units = Fixed costs / (Price − Variable cost per unit)",
+      "inputs": [
+        {
+          "key": "fixed",
+          "label": "Fixed costs",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "price",
+          "label": "Price per unit",
+          "type": "number",
+          "unit": "currency",
+          "default": 50,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "variable",
+          "label": "Variable cost per unit",
+          "type": "number",
+          "unit": "currency",
+          "default": 30,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 39,
+      "id": "contribution-margin",
+      "title": "Contribution margin calculator",
+      "href": "contribution-margin.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Calculate the contribution margin per unit and as a percentage of sales, plus the break-even volume when fixed costs are known.",
+      "tags": [
+        "margin",
+        "costs",
+        "break-even"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Contribution margin % = (Price − Variable cost) / Price × 100",
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Price per unit",
+          "type": "number",
+          "unit": "currency",
+          "default": 50,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "variable",
+          "label": "Variable cost per unit",
+          "type": "number",
+          "unit": "currency",
+          "default": 30,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "fixed",
+          "label": "Fixed costs",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 40,
+      "id": "burn-runway",
+      "title": "Burn rate and runway calculator",
+      "href": "burn-runway.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Work out your monthly net burn rate and how many months of runway your cash on hand gives you before the money runs out.",
+      "tags": [
+        "startup",
+        "runway",
+        "burn rate"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Net burn = Expenses − Revenue;  Runway = Cash / Net burn",
+      "inputs": [
+        {
+          "key": "cash",
+          "label": "Cash on hand",
+          "type": "number",
+          "unit": "currency",
+          "default": 120000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "revenue",
+          "label": "Monthly revenue",
+          "type": "number",
+          "unit": "currency",
+          "default": 5000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "expenses",
+          "label": "Monthly expenses",
+          "type": "number",
+          "unit": "currency",
+          "default": 15000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 41,
+      "id": "cac",
+      "title": "Customer acquisition cost (CAC) calculator",
+      "href": "cac.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Calculate customer acquisition cost from your total sales and marketing spend and the number of new customers won in the period.",
+      "tags": [
+        "marketing",
+        "acquisition",
+        "cac"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "CAC = Sales & marketing spend / New customers",
+      "inputs": [
+        {
+          "key": "spend",
+          "label": "Sales & marketing spend",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "customers",
+          "label": "New customers won",
+          "type": "number",
+          "unit": null,
+          "default": 200,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 42,
+      "id": "ltv",
+      "title": "Customer lifetime value (LTV) calculator",
+      "href": "ltv.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Estimate margin-adjusted customer lifetime value from monthly revenue per customer, gross margin and your monthly churn rate.",
+      "tags": [
+        "retention",
+        "clv",
+        "ltv"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "LTV = ARPU × Gross margin % / Monthly churn rate",
+      "inputs": [
+        {
+          "key": "arpu",
+          "label": "Average revenue per user (monthly)",
+          "type": "number",
+          "unit": "currency",
+          "default": 50,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "marginPct",
+          "label": "Gross margin",
+          "type": "number",
+          "unit": "percent",
+          "default": 80,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "churnPct",
+          "label": "Monthly churn rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 5,
+          "min": 0.1,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "position": 43,
+      "id": "churn",
+      "title": "Churn rate calculator",
+      "href": "churn.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Calculate your customer churn rate and retention rate from the number of customers you started with and how many were lost.",
+      "tags": [
+        "retention",
+        "churn",
+        "saas"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Churn % = Customers lost / Customers at start × 100",
+      "inputs": [
+        {
+          "key": "start",
+          "label": "Customers at the start",
+          "type": "number",
+          "unit": null,
+          "default": 1000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "lost",
+          "label": "Customers lost",
+          "type": "number",
+          "unit": null,
+          "default": 40,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 44,
+      "id": "mrr-arr",
+      "title": "MRR and ARR calculator",
+      "href": "mrr-arr.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Convert your paying customer count and average monthly revenue per user into monthly recurring revenue and annual recurring revenue.",
+      "tags": [
+        "saas",
+        "revenue",
+        "mrr",
+        "arr"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "MRR = Customers × ARPU;  ARR = MRR × 12",
+      "inputs": [
+        {
+          "key": "customers",
+          "label": "Paying customers",
+          "type": "number",
+          "unit": null,
+          "default": 500,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "arpu",
+          "label": "Average revenue per user (monthly)",
+          "type": "number",
+          "unit": "currency",
+          "default": 49,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 45,
+      "id": "inventory-turnover",
+      "title": "Inventory turnover calculator",
+      "href": "inventory-turnover.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Calculate how many times your inventory turns over in a year and the average number of days stock sits on the shelf before it sells.",
+      "tags": [
+        "inventory",
+        "operations",
+        "retail"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Inventory turnover = COGS / Average inventory;  Days = 365 / Turnover",
+      "inputs": [
+        {
+          "key": "cogs",
+          "label": "Annual cost of goods sold",
+          "type": "number",
+          "unit": "currency",
+          "default": 600000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "avgInventory",
+          "label": "Average inventory value",
+          "type": "number",
+          "unit": "currency",
+          "default": 100000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 46,
+      "id": "vat",
+      "title": "VAT calculator",
+      "href": "vat.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Add VAT to a net amount or strip VAT out of a gross, tax-inclusive amount to find the tax charged and the pre-tax price.",
+      "tags": [
+        "vat",
+        "tax",
+        "pricing"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Add: gross = net × (1 + rate).  Remove: net = gross / (1 + rate)",
+      "inputs": [
+        {
+          "key": "amount",
+          "label": "Amount",
+          "type": "number",
+          "unit": "currency",
+          "default": 1000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "VAT rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 20,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "mode",
+          "label": "Calculation",
+          "type": "select",
+          "unit": null,
+          "default": "add",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 47,
+      "id": "sales-tax",
+      "title": "Sales tax calculator",
+      "href": "sales-tax.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Add sales tax to a price or work backwards from a tax-inclusive receipt total to find the tax paid and the pre-tax amount.",
+      "tags": [
+        "sales tax",
+        "tax",
+        "retail"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Add: total = price × (1 + rate).  Remove: price = total / (1 + rate)",
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Price",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rate",
+          "label": "Sales tax rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 8,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "mode",
+          "label": "Calculation",
+          "type": "select",
+          "unit": null,
+          "default": "add",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 48,
+      "id": "discount",
+      "title": "Discount calculator",
+      "href": "discount.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Work out the final price after a percentage discount plus any fixed money-off, and see the saving as a percentage of the original price.",
+      "tags": [
+        "discount",
+        "pricing",
+        "retail"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Saving = Price × Discount% + Fixed off;  Final = max(0, Price − Saving)",
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Original price",
+          "type": "number",
+          "unit": "currency",
+          "default": 200,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "discountPct",
+          "label": "Discount",
+          "type": "number",
+          "unit": "percent",
+          "default": 25,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "extraFixed",
+          "label": "Extra fixed amount off",
+          "type": "number",
+          "unit": "currency",
+          "default": 0,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 49,
+      "id": "freelance-rate",
+      "title": "Freelance hourly rate calculator",
+      "href": "freelance-rate.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Work out the hourly rate a freelancer must charge to hit a target take-home pay after business expenses and tax are covered.",
+      "tags": [
+        "freelance",
+        "rate",
+        "self-employed"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Rate = [Take-home / (1 − tax%) + Expenses] / (Hours per week × Weeks per year)",
+      "inputs": [
+        {
+          "key": "targetTakeHome",
+          "label": "Target take-home pay (per year)",
+          "type": "number",
+          "unit": "currency",
+          "default": 80000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "expenses",
+          "label": "Business expenses (per year)",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "taxRate",
+          "label": "Tax rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 25,
+          "min": 0,
+          "max": 99
+        },
+        {
+          "key": "hoursPerWeek",
+          "label": "Billable hours per week",
+          "type": "number",
+          "unit": null,
+          "default": 25,
+          "min": 1,
+          "max": 80
+        },
+        {
+          "key": "weeksPerYear",
+          "label": "Weeks worked per year",
+          "type": "number",
+          "unit": null,
+          "default": 48,
+          "min": 1,
+          "max": 52
+        }
+      ]
+    },
+    {
+      "position": 50,
+      "id": "project-quote",
+      "title": "Project quote calculator",
+      "href": "project-quote.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Build a client project quote from estimated hours and an hourly rate, adding a contingency buffer and applying any discount.",
+      "tags": [
+        "freelance",
+        "quote",
+        "pricing"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Total = (Hours × Rate) × (1 + Contingency%) × (1 − Discount%)",
+      "inputs": [
+        {
+          "key": "hours",
+          "label": "Estimated hours",
+          "type": "number",
+          "unit": null,
+          "default": 40,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "hourlyRate",
+          "label": "Hourly rate",
+          "type": "number",
+          "unit": "currency",
+          "default": 85,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "contingencyPct",
+          "label": "Contingency buffer",
+          "type": "number",
+          "unit": "percent",
+          "default": 10,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "discountPct",
+          "label": "Client discount",
+          "type": "number",
+          "unit": "percent",
+          "default": 5,
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "position": 51,
+      "id": "billable-utilization",
+      "title": "Billable utilization calculator",
+      "href": "billable-utilization.html",
+      "type": "calculator",
+      "category": "Business & freelancing",
+      "categoryId": "business",
+      "description": "Calculate billable utilization as a percentage of your total hours worked, and see how much non-billable time that leaves.",
+      "tags": [
+        "freelance",
+        "utilization",
+        "productivity"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Utilization % = Billable hours / Total hours × 100",
+      "inputs": [
+        {
+          "key": "billableHours",
+          "label": "Billable hours",
+          "type": "number",
+          "unit": null,
+          "default": 25,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "totalHours",
+          "label": "Total hours worked",
+          "type": "number",
+          "unit": null,
+          "default": 40,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 52,
+      "id": "cpm",
+      "title": "CPM calculator",
+      "href": "cpm.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Turn impressions and a CPM rate into advertising revenue, and see what every 1,000 impressions earns you.",
+      "tags": [
+        "advertising",
+        "cpm",
+        "revenue"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Revenue = (Impressions / 1,000) × CPM",
+      "inputs": [
+        {
+          "key": "impressions",
+          "label": "Impressions",
+          "type": "number",
+          "unit": null,
+          "default": 100000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "cpm",
+          "label": "CPM",
+          "type": "number",
+          "unit": "currency",
+          "default": 5,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 53,
+      "id": "page-rpm",
+      "title": "Page RPM calculator",
+      "href": "page-rpm.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Calculate page RPM from total revenue and pageviews, and see revenue per session and per view.",
+      "tags": [
+        "advertising",
+        "rpm",
+        "pageviews"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "RPM = (Revenue / Pageviews) × 1,000",
+      "inputs": [
+        {
+          "key": "pageviews",
+          "label": "Pageviews",
+          "type": "number",
+          "unit": null,
+          "default": 100000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "revenue",
+          "label": "Revenue",
+          "type": "number",
+          "unit": "currency",
+          "default": 500,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 54,
+      "id": "cpc",
+      "title": "CPC calculator",
+      "href": "cpc.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Estimate revenue from clicks and a cost-per-click rate, and see the average value of each click.",
+      "tags": [
+        "advertising",
+        "cpc",
+        "revenue"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Revenue = Clicks × CPC",
+      "inputs": [
+        {
+          "key": "clicks",
+          "label": "Clicks",
+          "type": "number",
+          "unit": null,
+          "default": 2000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "cpc",
+          "label": "Cost per click",
+          "type": "number",
+          "unit": "currency",
+          "default": 0.5,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 55,
+      "id": "ctr",
+      "title": "CTR calculator",
+      "href": "ctr.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Calculate click-through rate from impressions and clicks, and see how engaging your ads or links are.",
+      "tags": [
+        "advertising",
+        "ctr",
+        "engagement"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "CTR = (Clicks / Impressions) × 100",
+      "inputs": [
+        {
+          "key": "impressions",
+          "label": "Impressions",
+          "type": "number",
+          "unit": null,
+          "default": 100000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "clicks",
+          "label": "Clicks",
+          "type": "number",
+          "unit": null,
+          "default": 2500,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 56,
+      "id": "traffic-for-revenue",
+      "title": "Traffic for revenue calculator",
+      "href": "traffic-for-revenue.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Find how many sessions and pageviews per month and per day you need to hit a revenue goal at a given RPM.",
+      "tags": [
+        "traffic",
+        "rpm",
+        "planning"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Sessions = (Revenue goal / RPM) × 1,000",
+      "inputs": [
+        {
+          "key": "revenueGoal",
+          "label": "Monthly revenue goal",
+          "type": "number",
+          "unit": "currency",
+          "default": 5000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rpm",
+          "label": "Session RPM",
+          "type": "number",
+          "unit": "currency",
+          "default": 15,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "pagesPerSession",
+          "label": "Pages per session",
+          "type": "number",
+          "unit": null,
+          "default": 1.5,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 57,
+      "id": "affiliate-commission",
+      "title": "Affiliate commission calculator",
+      "href": "affiliate-commission.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Estimate affiliate earnings from monthly sales, order value and commission rate, after refunds and chargebacks.",
+      "tags": [
+        "affiliate",
+        "commission",
+        "ecommerce"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Net = Orders × Order value × Commission% × (1 − Refund%)",
+      "inputs": [
+        {
+          "key": "sales",
+          "label": "Orders per month",
+          "type": "number",
+          "unit": null,
+          "default": 200,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "orderValue",
+          "label": "Average order value",
+          "type": "number",
+          "unit": "currency",
+          "default": 80,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "commissionPct",
+          "label": "Commission rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 30,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "refundPct",
+          "label": "Refund / chargeback rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 5,
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "position": 58,
+      "id": "website-profit",
+      "title": "Website profit calculator",
+      "href": "website-profit.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Calculate monthly website profit after hosting, tools, content and other costs, plus the margin and break-even RPM.",
+      "tags": [
+        "website",
+        "profit",
+        "costs"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Profit = Revenue − (Hosting + Tools + Content + Other) · Margin = Profit / Revenue × 100",
+      "inputs": [
+        {
+          "key": "revenue",
+          "label": "Monthly revenue",
+          "type": "number",
+          "unit": "currency",
+          "default": 4000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "hosting",
+          "label": "Hosting & domains",
+          "type": "number",
+          "unit": "currency",
+          "default": 20,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "tools",
+          "label": "Software & tools",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "content",
+          "label": "Content & marketing",
+          "type": "number",
+          "unit": "currency",
+          "default": 300,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "other",
+          "label": "Other costs",
+          "type": "number",
+          "unit": "currency",
+          "default": 50,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "pageviews",
+          "label": "Monthly pageviews",
+          "type": "number",
+          "unit": null,
+          "default": 100000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 59,
+      "id": "youtube-revenue",
+      "title": "YouTube revenue calculator",
+      "href": "youtube-revenue.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Estimate monthly YouTube income from monetized views, RPM and sponsorship deals, plus the annual total.",
+      "tags": [
+        "youtube",
+        "creator",
+        "rpm"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Total = (Monetized views / 1,000) × RPM + Deals × Fee",
+      "inputs": [
+        {
+          "key": "monetizedViews",
+          "label": "Monetized views per month",
+          "type": "number",
+          "unit": null,
+          "default": 500000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "rpm",
+          "label": "RPM (per 1,000 monetized views)",
+          "type": "number",
+          "unit": "currency",
+          "default": 4,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "sponsorDeals",
+          "label": "Sponsor deals per month",
+          "type": "number",
+          "unit": null,
+          "default": 2,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "sponsorFee",
+          "label": "Average fee per deal",
+          "type": "number",
+          "unit": "currency",
+          "default": 1500,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 60,
+      "id": "creator-hourly",
+      "title": "Creator hourly rate calculator",
+      "href": "creator-hourly.html",
+      "type": "calculator",
+      "category": "Website & creator income",
+      "categoryId": "monetization",
+      "description": "Work out your effective hourly rate from creator income and the hours you worked, plus the 40-hour-week equivalent.",
+      "tags": [
+        "creator",
+        "hourly",
+        "income"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Hourly rate = Revenue ÷ Hours worked",
+      "inputs": [
+        {
+          "key": "revenue",
+          "label": "Revenue for the period",
+          "type": "number",
+          "unit": "currency",
+          "default": 5000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "hours",
+          "label": "Hours worked in the period",
+          "type": "number",
+          "unit": null,
+          "default": 120,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 61,
+      "id": "forex-pip-value",
+      "title": "Forex pip value calculator",
+      "href": "forex-pip-value.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Calculate the value of one pip in your account currency for any forex pair, contract size and number of lots, in standard or fractional pips.",
+      "tags": [
+        "forex",
+        "pip",
+        "lots",
+        "currency"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Pip value = pip size × contract size × lots × quote-to-account rate",
+      "inputs": [
+        {
+          "key": "pipSize",
+          "label": "Pip size",
+          "type": "select",
+          "unit": null,
+          "default": "0.0001",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "contractSize",
+          "label": "Contract size (units per lot)",
+          "type": "number",
+          "unit": null,
+          "default": 100000,
+          "min": 1,
+          "max": null
+        },
+        {
+          "key": "lots",
+          "label": "Number of lots",
+          "type": "number",
+          "unit": null,
+          "default": 1,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "quoteToAccountRate",
+          "label": "Quote-to-account rate",
+          "type": "number",
+          "unit": null,
+          "default": 1,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 62,
+      "id": "position-size",
+      "title": "Position size calculator",
+      "href": "position-size.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out the forex position size in lots and units so a stop-loss only risks a set percentage of your account balance on each trade.",
+      "tags": [
+        "forex",
+        "risk",
+        "position size",
+        "lots"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Lots = (balance × risk%) / (stop in pips × pip value per lot)",
+      "inputs": [
+        {
+          "key": "balance",
+          "label": "Account balance",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "riskPct",
+          "label": "Risk per trade",
+          "type": "number",
+          "unit": "percent",
+          "default": 1,
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "stopPips",
+          "label": "Stop distance (pips)",
+          "type": "number",
+          "unit": null,
+          "default": 25,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "pipValuePerLot",
+          "label": "Pip value per lot",
+          "type": "number",
+          "unit": "currency",
+          "default": 10,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 63,
+      "id": "risk-reward",
+      "title": "Risk-reward ratio calculator",
+      "href": "risk-reward.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Compare the risk and reward of a trade from its entry, stop and target prices to get the reward-to-risk ratio and break-even win rate.",
+      "tags": [
+        "risk",
+        "reward",
+        "trading",
+        "win rate"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Reward-to-risk = |target − entry| / |entry − stop|",
+      "inputs": [
+        {
+          "key": "entry",
+          "label": "Entry price",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "stop",
+          "label": "Stop price",
+          "type": "number",
+          "unit": "currency",
+          "default": 95,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "target",
+          "label": "Target price",
+          "type": "number",
+          "unit": "currency",
+          "default": 115,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "side",
+          "label": "Direction",
+          "type": "select",
+          "unit": null,
+          "default": "long",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "account",
+          "label": "Account balance",
+          "type": "number",
+          "unit": "currency",
+          "default": 10000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "riskPct",
+          "label": "Risk per trade",
+          "type": "number",
+          "unit": "percent",
+          "default": 1,
+          "min": 0,
+          "max": 100
+        }
+      ]
+    },
+    {
+      "position": 64,
+      "id": "crypto-profit",
+      "title": "Crypto profit calculator",
+      "href": "crypto-profit.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Calculate gross and net crypto profit or loss after round-trip fees for a long or short trade, plus return on investment.",
+      "tags": [
+        "crypto",
+        "profit",
+        "roi",
+        "fees"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Net P&L = (exit − entry) × quantity − (entry + exit) × quantity × fee%  (sign flips for shorts)",
+      "inputs": [
+        {
+          "key": "entry",
+          "label": "Entry price",
+          "type": "number",
+          "unit": "currency",
+          "default": 60000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "exit",
+          "label": "Exit price",
+          "type": "number",
+          "unit": "currency",
+          "default": 66000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "quantity",
+          "label": "Quantity",
+          "type": "number",
+          "unit": null,
+          "default": 0.5,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "feePct",
+          "label": "Round-trip fee",
+          "type": "number",
+          "unit": "percent",
+          "default": 0.1,
+          "min": 0,
+          "max": 25
+        },
+        {
+          "key": "side",
+          "label": "Direction",
+          "type": "select",
+          "unit": null,
+          "default": "long",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 65,
+      "id": "crypto-dca",
+      "title": "Crypto DCA calculator",
+      "href": "crypto-dca.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Find the average cost, total units and current profit or loss of a dollar-cost averaging plan across a series of buy prices.",
+      "tags": [
+        "crypto",
+        "dca",
+        "average cost",
+        "investing"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Units bought = amount ÷ price at each buy; average cost = total invested ÷ total units",
+      "inputs": [
+        {
+          "key": "prices",
+          "label": "Buy prices",
+          "type": "text",
+          "unit": null,
+          "default": "10000, 11000, 12000",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "amountPerBuy",
+          "label": "Amount invested at each buy",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "current",
+          "label": "Current price",
+          "type": "number",
+          "unit": "currency",
+          "default": 13000,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 66,
+      "id": "crypto-liquidation",
+      "title": "Crypto liquidation price calculator",
+      "href": "crypto-liquidation.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Estimate the liquidation price of a leveraged long or short crypto position and how far the market must move to reach it.",
+      "tags": [
+        "crypto",
+        "leverage",
+        "liquidation",
+        "risk"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Long: L = entry × (1 − 1/leverage + m).  Short: L = entry × (1 + 1/leverage − m)",
+      "inputs": [
+        {
+          "key": "entry",
+          "label": "Entry price",
+          "type": "number",
+          "unit": "currency",
+          "default": 100,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "leverage",
+          "label": "Leverage",
+          "type": "number",
+          "unit": "number",
+          "default": 10,
+          "min": 1,
+          "max": 125
+        },
+        {
+          "key": "maintenanceRatePct",
+          "label": "Maintenance margin rate",
+          "type": "number",
+          "unit": "percent",
+          "default": 0.5,
+          "min": 0,
+          "max": 50
+        },
+        {
+          "key": "side",
+          "label": "Direction",
+          "type": "select",
+          "unit": null,
+          "default": "long",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 67,
+      "id": "crypto-fees",
+      "title": "Crypto trading fees calculator",
+      "href": "crypto-fees.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Add up cryptocurrency trading fees across many trades and see the total cost as a percentage of the total volume you traded.",
+      "tags": [
+        "crypto",
+        "fees",
+        "costs",
+        "trading"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Total fees = trade amount × fee% × number of trades",
+      "inputs": [
+        {
+          "key": "tradeAmount",
+          "label": "Amount per trade",
+          "type": "number",
+          "unit": "currency",
+          "default": 5000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "feePct",
+          "label": "Fee per trade",
+          "type": "number",
+          "unit": "percent",
+          "default": 0.1,
+          "min": 0,
+          "max": 25
+        },
+        {
+          "key": "trades",
+          "label": "Number of trades",
+          "type": "number",
+          "unit": null,
+          "default": 20,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 68,
+      "id": "market-cap-fdv",
+      "title": "Market cap and FDV calculator",
+      "href": "market-cap-fdv.html",
+      "type": "calculator",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Calculate crypto market capitalisation and fully diluted valuation from price and supply, with the circulating supply share.",
+      "tags": [
+        "crypto",
+        "market cap",
+        "fdv",
+        "valuation"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Market cap = price × circulating supply;  FDV = price × total (or max) supply",
+      "inputs": [
+        {
+          "key": "price",
+          "label": "Price per coin",
+          "type": "number",
+          "unit": "currency",
+          "default": 2,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "circulatingSupply",
+          "label": "Circulating supply",
+          "type": "number",
+          "unit": null,
+          "default": 100000000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "totalSupply",
+          "label": "Total supply",
+          "type": "number",
+          "unit": null,
+          "default": 200000000,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "maxSupply",
+          "label": "Max supply",
+          "type": "number",
+          "unit": "number",
+          "default": 0,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 69,
+      "id": "percentage",
+      "title": "Percentage calculator",
+      "href": "percentage.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Work out percentages three ways: find a percent of a number, express one number as a percent of another, or find the whole from a percent.",
+      "tags": [
+        "percentage",
+        "percent",
+        "maths"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "part = whole × percent/100   ·   percent = part/whole × 100   ·   whole = part / (percent/100)",
+      "inputs": [
+        {
+          "key": "mode",
+          "label": "What do you want to find?",
+          "type": "select",
+          "unit": null,
+          "default": "of",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "a",
+          "label": "First value (A)",
+          "type": "number",
+          "unit": null,
+          "default": 25,
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "b",
+          "label": "Second value (B)",
+          "type": "number",
+          "unit": null,
+          "default": 80,
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 70,
+      "id": "percentage-change",
+      "title": "Percentage change calculator",
+      "href": "percentage-change.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Calculate the percentage increase or decrease between two values, and see the absolute change and direction of the move.",
+      "tags": [
+        "percentage",
+        "change",
+        "increase"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "% change = (to − from) / |from| × 100",
+      "inputs": [
+        {
+          "key": "from",
+          "label": "Original / starting value",
+          "type": "number",
+          "unit": null,
+          "default": 200,
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "to",
+          "label": "New / finishing value",
+          "type": "number",
+          "unit": null,
+          "default": 250,
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 71,
+      "id": "average",
+      "title": "Average calculator",
+      "href": "average.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Find the mean, sum, count, minimum, maximum and median of any list of numbers you paste in.",
+      "tags": [
+        "average",
+        "mean",
+        "statistics"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "mean = (x₁ + x₂ + … + xₙ) / n",
+      "inputs": [
+        {
+          "key": "numbers",
+          "label": "Numbers",
+          "type": "text",
+          "unit": null,
+          "default": "10, 20, 30, 40, 50",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 72,
+      "id": "mean-median-mode",
+      "title": "Mean, median and mode calculator",
+      "href": "mean-median-mode.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Calculate the mean, median, mode, range and count of a data set to see how its values are centred and spread.",
+      "tags": [
+        "statistics",
+        "mean",
+        "median",
+        "mode"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "mean = Σx / n   ·   median = middle value of the sorted list   ·   mode = most frequent value",
+      "inputs": [
+        {
+          "key": "numbers",
+          "label": "Numbers",
+          "type": "text",
+          "unit": null,
+          "default": "2, 4, 4, 4, 5, 5, 7, 9",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 73,
+      "id": "standard-deviation",
+      "title": "Standard deviation calculator",
+      "href": "standard-deviation.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Measure the spread of a data set by calculating its standard deviation and variance for either a sample or a population.",
+      "tags": [
+        "statistics",
+        "standard deviation",
+        "variance"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "sample s = √( Σ(x − x̄)² / (n − 1) )   ·   population σ = √( Σ(x − x̄)² / n )",
+      "inputs": [
+        {
+          "key": "numbers",
+          "label": "Numbers",
+          "type": "text",
+          "unit": null,
+          "default": "2, 4, 4, 4, 5, 5, 7, 9",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "type",
+          "label": "Data set type",
+          "type": "select",
+          "unit": null,
+          "default": "sample",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 74,
+      "id": "ratio",
+      "title": "Ratio calculator",
+      "href": "ratio.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Simplify any two numbers into their smallest ratio and see the decimal value and each side's share of the total.",
+      "tags": [
+        "ratio",
+        "proportion",
+        "simplify"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "a : b = (a ÷ gcd) : (b ÷ gcd)   ·   A share = a / (a + b) × 100",
+      "inputs": [
+        {
+          "key": "a",
+          "label": "First value (A)",
+          "type": "number",
+          "unit": null,
+          "default": 4,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "b",
+          "label": "Second value (B)",
+          "type": "number",
+          "unit": null,
+          "default": 6,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 75,
+      "id": "permutations-combinations",
+      "title": "Permutations and combinations calculator",
+      "href": "permutations-combinations.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Count the permutations or combinations of choosing r items from n, with the exact formula and factorials shown.",
+      "tags": [
+        "probability",
+        "permutations",
+        "combinations"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "P(n, r) = n! / (n − r)!   ·   C(n, r) = n! / (r! × (n − r)!)",
+      "inputs": [
+        {
+          "key": "mode",
+          "label": "Order matters?",
+          "type": "select",
+          "unit": null,
+          "default": "permutations",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "n",
+          "label": "Total items (n)",
+          "type": "number",
+          "unit": null,
+          "default": 5,
+          "min": 0,
+          "max": null
+        },
+        {
+          "key": "r",
+          "label": "Items chosen (r)",
+          "type": "number",
+          "unit": null,
+          "default": 2,
+          "min": 0,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 76,
+      "id": "quadratic",
+      "title": "Quadratic equation solver",
+      "href": "quadratic.html",
+      "type": "calculator",
+      "category": "Math & statistics",
+      "categoryId": "math",
+      "description": "Solve a quadratic equation for real or complex roots, with the discriminant, vertex and axis of symmetry shown.",
+      "tags": [
+        "algebra",
+        "quadratic",
+        "roots"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "x = ( −b ± √(b² − 4ac) ) / 2a   ·   discriminant D = b² − 4ac   ·   vertex x = −b / 2a",
+      "inputs": [
+        {
+          "key": "a",
+          "label": "Coefficient a (of x²)",
+          "type": "number",
+          "unit": null,
+          "default": 1,
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "b",
+          "label": "Coefficient b (of x)",
+          "type": "number",
+          "unit": null,
+          "default": -3,
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "c",
+          "label": "Constant c",
+          "type": "number",
+          "unit": null,
+          "default": 2,
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 77,
+      "id": "unit-converter",
+      "title": "Unit converter",
+      "href": "unit-converter.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert between metric and imperial units of length, mass, temperature, volume, area, speed, time and data.",
+      "tags": [
+        "convert",
+        "units",
+        "metric",
+        "imperial"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "result = value × (factor_from / factor_to), with temperature handled by dedicated formulas",
+      "inputs": [
+        {
+          "key": "category",
+          "label": "Category",
+          "type": "select",
+          "unit": null,
+          "default": "length",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "value",
+          "label": "Value to convert",
+          "type": "number",
+          "unit": null,
+          "default": 1,
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "from",
+          "label": "From unit",
+          "type": "select",
+          "unit": null,
+          "default": "m",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "to",
+          "label": "To unit",
+          "type": "select",
+          "unit": null,
+          "default": "ft",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 78,
+      "id": "date-difference",
+      "title": "Date difference calculator",
+      "href": "date-difference.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Find the number of days, weeks, months, years and business days between two dates.",
+      "tags": [
+        "dates",
+        "days between",
+        "time"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "days = floor((end − start) / 86,400,000)  ·  weekdays counted Mon–Fri",
+      "inputs": [
+        {
+          "key": "start",
+          "label": "Start date",
+          "type": "date",
+          "unit": null,
+          "default": "2026-01-01",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "end",
+          "label": "End date",
+          "type": "date",
+          "unit": null,
+          "default": "2026-12-31",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 79,
+      "id": "business-days",
+      "title": "Business days calculator",
+      "href": "business-days.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Count working days between two dates, optionally excluding public holidays.",
+      "tags": [
+        "dates",
+        "working days",
+        "business"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "working days = weekdays(Mon–Fri) − public holidays",
+      "inputs": [
+        {
+          "key": "start",
+          "label": "Start date",
+          "type": "date",
+          "unit": null,
+          "default": "2026-01-01",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "end",
+          "label": "End date",
+          "type": "date",
+          "unit": null,
+          "default": "2026-01-31",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "holidays",
+          "label": "Public holidays to exclude",
+          "type": "number",
+          "unit": null,
+          "default": 0,
+          "min": 0,
+          "max": 366
+        }
+      ]
+    },
+    {
+      "position": 80,
+      "id": "bmi",
+      "title": "BMI calculator",
+      "href": "bmi.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Calculate body mass index from height and weight in metric or imperial units, with the standard category.",
+      "tags": [
+        "health",
+        "bmi",
+        "weight"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "BMI = weight(kg) / height(m)²",
+      "inputs": [
+        {
+          "key": "units",
+          "label": "Units",
+          "type": "select",
+          "unit": null,
+          "default": "metric",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "weight",
+          "label": "Weight (kg or lb)",
+          "type": "number",
+          "unit": null,
+          "default": 70,
+          "min": 1,
+          "max": null
+        },
+        {
+          "key": "height",
+          "label": "Height (cm or in)",
+          "type": "number",
+          "unit": null,
+          "default": 175,
+          "min": 1,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 81,
+      "id": "bmr-tdee",
+      "title": "BMR and TDEE calculator",
+      "href": "bmr-tdee.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Estimate basal metabolic rate and total daily energy expenditure with the Mifflin-St Jeor equation and activity levels.",
+      "tags": [
+        "health",
+        "calories",
+        "bmr",
+        "tdee"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Mifflin-St Jeor: BMR = 10·kg + 6.25·cm − 5·age + (male ? +5 : −161)  ·  TDEE = BMR × activity factor",
+      "inputs": [
+        {
+          "key": "weight",
+          "label": "Weight (kg)",
+          "type": "number",
+          "unit": null,
+          "default": 70,
+          "min": 1,
+          "max": null
+        },
+        {
+          "key": "height",
+          "label": "Height (cm)",
+          "type": "number",
+          "unit": null,
+          "default": 175,
+          "min": 1,
+          "max": null
+        },
+        {
+          "key": "age",
+          "label": "Age (years)",
+          "type": "number",
+          "unit": null,
+          "default": 30,
+          "min": 1,
+          "max": 120
+        },
+        {
+          "key": "sex",
+          "label": "Sex",
+          "type": "select",
+          "unit": null,
+          "default": "male",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "activity",
+          "label": "Activity level",
+          "type": "select",
+          "unit": null,
+          "default": "moderate",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 82,
+      "id": "age",
+      "title": "Age calculator",
+      "href": "age.html",
+      "type": "calculator",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Calculate exact age in years, months and days from a birth date, plus total days and days to the next birthday.",
+      "tags": [
+        "dates",
+        "age",
+        "birthday"
+      ],
+      "family": null,
+      "parent": null,
+      "formula": "Count whole years, then whole months, then remaining days between the two dates.",
+      "inputs": [
+        {
+          "key": "birth",
+          "label": "Date of birth",
+          "type": "date",
+          "unit": null,
+          "default": "1990-06-15",
+          "min": null,
+          "max": null
+        },
+        {
+          "key": "asof",
+          "label": "Age on date",
+          "type": "date",
+          "unit": null,
+          "default": "2026-10-14",
+          "min": null,
+          "max": null
+        }
+      ]
+    },
+    {
+      "position": 83,
+      "id": "convert-etb-to-eur",
+      "title": "ETB to EUR converter",
+      "href": "convert-etb-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 84,
+      "id": "convert-etb-to-gbp",
+      "title": "ETB to GBP converter",
+      "href": "convert-etb-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 85,
+      "id": "convert-etb-to-inr",
+      "title": "ETB to INR converter",
+      "href": "convert-etb-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 86,
+      "id": "convert-etb-to-kes",
+      "title": "ETB to KES converter",
+      "href": "convert-etb-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 87,
+      "id": "convert-etb-to-ngn",
+      "title": "ETB to NGN converter",
+      "href": "convert-etb-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 88,
+      "id": "convert-etb-to-usd",
+      "title": "ETB to USD converter",
+      "href": "convert-etb-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 89,
+      "id": "convert-etb-to-zar",
+      "title": "ETB to ZAR converter",
+      "href": "convert-etb-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Ethiopian birr (ETB) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ETB",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Ethiopian birr",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 90,
+      "id": "convert-eur-to-etb",
+      "title": "EUR to ETB converter",
+      "href": "convert-eur-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 91,
+      "id": "convert-eur-to-gbp",
+      "title": "EUR to GBP converter",
+      "href": "convert-eur-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 92,
+      "id": "convert-eur-to-inr",
+      "title": "EUR to INR converter",
+      "href": "convert-eur-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 93,
+      "id": "convert-eur-to-kes",
+      "title": "EUR to KES converter",
+      "href": "convert-eur-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 94,
+      "id": "convert-eur-to-ngn",
+      "title": "EUR to NGN converter",
+      "href": "convert-eur-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 95,
+      "id": "convert-eur-to-usd",
+      "title": "EUR to USD converter",
+      "href": "convert-eur-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 96,
+      "id": "convert-eur-to-zar",
+      "title": "EUR to ZAR converter",
+      "href": "convert-eur-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Euro (EUR) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "EUR",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Euro",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 97,
+      "id": "convert-gbp-to-etb",
+      "title": "GBP to ETB converter",
+      "href": "convert-gbp-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 98,
+      "id": "convert-gbp-to-eur",
+      "title": "GBP to EUR converter",
+      "href": "convert-gbp-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 99,
+      "id": "convert-gbp-to-inr",
+      "title": "GBP to INR converter",
+      "href": "convert-gbp-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 100,
+      "id": "convert-gbp-to-kes",
+      "title": "GBP to KES converter",
+      "href": "convert-gbp-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 101,
+      "id": "convert-gbp-to-ngn",
+      "title": "GBP to NGN converter",
+      "href": "convert-gbp-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 102,
+      "id": "convert-gbp-to-usd",
+      "title": "GBP to USD converter",
+      "href": "convert-gbp-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 103,
+      "id": "convert-gbp-to-zar",
+      "title": "GBP to ZAR converter",
+      "href": "convert-gbp-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert British pound (GBP) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "GBP",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "British pound",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 104,
+      "id": "convert-inr-to-etb",
+      "title": "INR to ETB converter",
+      "href": "convert-inr-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 105,
+      "id": "convert-inr-to-eur",
+      "title": "INR to EUR converter",
+      "href": "convert-inr-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 106,
+      "id": "convert-inr-to-gbp",
+      "title": "INR to GBP converter",
+      "href": "convert-inr-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 107,
+      "id": "convert-inr-to-kes",
+      "title": "INR to KES converter",
+      "href": "convert-inr-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 108,
+      "id": "convert-inr-to-ngn",
+      "title": "INR to NGN converter",
+      "href": "convert-inr-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 109,
+      "id": "convert-inr-to-usd",
+      "title": "INR to USD converter",
+      "href": "convert-inr-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 110,
+      "id": "convert-inr-to-zar",
+      "title": "INR to ZAR converter",
+      "href": "convert-inr-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Indian rupee (INR) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "INR",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Indian rupee",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 111,
+      "id": "convert-kes-to-etb",
+      "title": "KES to ETB converter",
+      "href": "convert-kes-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 112,
+      "id": "convert-kes-to-eur",
+      "title": "KES to EUR converter",
+      "href": "convert-kes-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 113,
+      "id": "convert-kes-to-gbp",
+      "title": "KES to GBP converter",
+      "href": "convert-kes-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 114,
+      "id": "convert-kes-to-inr",
+      "title": "KES to INR converter",
+      "href": "convert-kes-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 115,
+      "id": "convert-kes-to-ngn",
+      "title": "KES to NGN converter",
+      "href": "convert-kes-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 116,
+      "id": "convert-kes-to-usd",
+      "title": "KES to USD converter",
+      "href": "convert-kes-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 117,
+      "id": "convert-kes-to-zar",
+      "title": "KES to ZAR converter",
+      "href": "convert-kes-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Kenyan shilling (KES) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "KES",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Kenyan shilling",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 118,
+      "id": "convert-ngn-to-etb",
+      "title": "NGN to ETB converter",
+      "href": "convert-ngn-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 119,
+      "id": "convert-ngn-to-eur",
+      "title": "NGN to EUR converter",
+      "href": "convert-ngn-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 120,
+      "id": "convert-ngn-to-gbp",
+      "title": "NGN to GBP converter",
+      "href": "convert-ngn-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 121,
+      "id": "convert-ngn-to-inr",
+      "title": "NGN to INR converter",
+      "href": "convert-ngn-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 122,
+      "id": "convert-ngn-to-kes",
+      "title": "NGN to KES converter",
+      "href": "convert-ngn-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 123,
+      "id": "convert-ngn-to-usd",
+      "title": "NGN to USD converter",
+      "href": "convert-ngn-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 124,
+      "id": "convert-ngn-to-zar",
+      "title": "NGN to ZAR converter",
+      "href": "convert-ngn-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert Nigerian naira (NGN) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "NGN",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "Nigerian naira",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 125,
+      "id": "convert-usd-to-etb",
+      "title": "USD to ETB converter",
+      "href": "convert-usd-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 126,
+      "id": "convert-usd-to-eur",
+      "title": "USD to EUR converter",
+      "href": "convert-usd-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 127,
+      "id": "convert-usd-to-gbp",
+      "title": "USD to GBP converter",
+      "href": "convert-usd-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 128,
+      "id": "convert-usd-to-inr",
+      "title": "USD to INR converter",
+      "href": "convert-usd-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 129,
+      "id": "convert-usd-to-kes",
+      "title": "USD to KES converter",
+      "href": "convert-usd-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 130,
+      "id": "convert-usd-to-ngn",
+      "title": "USD to NGN converter",
+      "href": "convert-usd-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 131,
+      "id": "convert-usd-to-zar",
+      "title": "USD to ZAR converter",
+      "href": "convert-usd-to-zar.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert US dollar (USD) to South African rand (ZAR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "USD",
+        "ZAR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "US dollar",
+        "South African rand"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 132,
+      "id": "convert-zar-to-etb",
+      "title": "ZAR to ETB converter",
+      "href": "convert-zar-to-etb.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to Ethiopian birr (ETB) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "ETB",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "Ethiopian birr"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 133,
+      "id": "convert-zar-to-eur",
+      "title": "ZAR to EUR converter",
+      "href": "convert-zar-to-eur.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to Euro (EUR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "EUR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "Euro"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 134,
+      "id": "convert-zar-to-gbp",
+      "title": "ZAR to GBP converter",
+      "href": "convert-zar-to-gbp.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to British pound (GBP) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "GBP",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "British pound"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 135,
+      "id": "convert-zar-to-inr",
+      "title": "ZAR to INR converter",
+      "href": "convert-zar-to-inr.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to Indian rupee (INR) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "INR",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "Indian rupee"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 136,
+      "id": "convert-zar-to-kes",
+      "title": "ZAR to KES converter",
+      "href": "convert-zar-to-kes.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to Kenyan shilling (KES) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "KES",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "Kenyan shilling"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 137,
+      "id": "convert-zar-to-ngn",
+      "title": "ZAR to NGN converter",
+      "href": "convert-zar-to-ngn.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to Nigerian naira (NGN) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "NGN",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "Nigerian naira"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 138,
+      "id": "convert-zar-to-usd",
+      "title": "ZAR to USD converter",
+      "href": "convert-zar-to-usd.html",
+      "type": "currency-pair",
+      "category": "Converters, dates & health",
+      "categoryId": "general",
+      "description": "Convert South African rand (ZAR) to US dollar (USD) with an indicative mid-market rate and a quick-amount table.",
+      "tags": [
+        "ZAR",
+        "USD",
+        "convert",
+        "currency",
+        "exchange rate",
+        "South African rand",
+        "US dollar"
+      ],
+      "family": "convert",
+      "parent": "convert.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 139,
+      "id": "rates-aed-hourly-to-salary",
+      "title": "AED hourly to salary",
+      "href": "rates-aed-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in UAE dirham (AED) to weekly, monthly and annual pay.",
+      "tags": [
+        "AED",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "UAE dirham"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 140,
+      "id": "rates-aud-hourly-to-salary",
+      "title": "AUD hourly to salary",
+      "href": "rates-aud-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Australian dollar (AUD) to weekly, monthly and annual pay.",
+      "tags": [
+        "AUD",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Australian dollar"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 141,
+      "id": "rates-cad-hourly-to-salary",
+      "title": "CAD hourly to salary",
+      "href": "rates-cad-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Canadian dollar (CAD) to weekly, monthly and annual pay.",
+      "tags": [
+        "CAD",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Canadian dollar"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 142,
+      "id": "rates-etb-hourly-to-salary",
+      "title": "ETB hourly to salary",
+      "href": "rates-etb-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Ethiopian birr (ETB) to weekly, monthly and annual pay.",
+      "tags": [
+        "ETB",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Ethiopian birr"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 143,
+      "id": "rates-eur-hourly-to-salary",
+      "title": "EUR hourly to salary",
+      "href": "rates-eur-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Euro (EUR) to weekly, monthly and annual pay.",
+      "tags": [
+        "EUR",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Euro"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 144,
+      "id": "rates-gbp-hourly-to-salary",
+      "title": "GBP hourly to salary",
+      "href": "rates-gbp-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in British pound (GBP) to weekly, monthly and annual pay.",
+      "tags": [
+        "GBP",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "British pound"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 145,
+      "id": "rates-inr-hourly-to-salary",
+      "title": "INR hourly to salary",
+      "href": "rates-inr-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Indian rupee (INR) to weekly, monthly and annual pay.",
+      "tags": [
+        "INR",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Indian rupee"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 146,
+      "id": "rates-kes-hourly-to-salary",
+      "title": "KES hourly to salary",
+      "href": "rates-kes-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Kenyan shilling (KES) to weekly, monthly and annual pay.",
+      "tags": [
+        "KES",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Kenyan shilling"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 147,
+      "id": "rates-ngn-hourly-to-salary",
+      "title": "NGN hourly to salary",
+      "href": "rates-ngn-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in Nigerian naira (NGN) to weekly, monthly and annual pay.",
+      "tags": [
+        "NGN",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "Nigerian naira"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 148,
+      "id": "rates-usd-hourly-to-salary",
+      "title": "USD hourly to salary",
+      "href": "rates-usd-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in US dollar (USD) to weekly, monthly and annual pay.",
+      "tags": [
+        "USD",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "US dollar"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 149,
+      "id": "rates-zar-hourly-to-salary",
+      "title": "ZAR hourly to salary",
+      "href": "rates-zar-hourly-to-salary.html",
+      "type": "salary",
+      "category": "Financial",
+      "categoryId": "finance",
+      "description": "Convert an hourly rate in South African rand (ZAR) to weekly, monthly and annual pay.",
+      "tags": [
+        "ZAR",
+        "hourly",
+        "salary",
+        "wage",
+        "annual pay",
+        "income",
+        "South African rand"
+      ],
+      "family": "rates",
+      "parent": "rates.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 150,
+      "id": "profit-bitcoin",
+      "title": "Bitcoin profit calculator",
+      "href": "profit-bitcoin.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Bitcoin (BTC) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Bitcoin",
+        "BTC",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 151,
+      "id": "profit-ethereum",
+      "title": "Ethereum profit calculator",
+      "href": "profit-ethereum.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Ethereum (ETH) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Ethereum",
+        "ETH",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 152,
+      "id": "profit-solana",
+      "title": "Solana profit calculator",
+      "href": "profit-solana.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Solana (SOL) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Solana",
+        "SOL",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 153,
+      "id": "profit-xrp",
+      "title": "XRP profit calculator",
+      "href": "profit-xrp.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your XRP (XRP) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "XRP",
+        "XRP",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 154,
+      "id": "profit-cardano",
+      "title": "Cardano profit calculator",
+      "href": "profit-cardano.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Cardano (ADA) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Cardano",
+        "ADA",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 155,
+      "id": "profit-dogecoin",
+      "title": "Dogecoin profit calculator",
+      "href": "profit-dogecoin.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Dogecoin (DOGE) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Dogecoin",
+        "DOGE",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 156,
+      "id": "profit-bnb",
+      "title": "BNB profit calculator",
+      "href": "profit-bnb.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your BNB (BNB) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "BNB",
+        "BNB",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 157,
+      "id": "profit-litecoin",
+      "title": "Litecoin profit calculator",
+      "href": "profit-litecoin.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Litecoin (LTC) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Litecoin",
+        "LTC",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 158,
+      "id": "profit-polkadot",
+      "title": "Polkadot profit calculator",
+      "href": "profit-polkadot.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Polkadot (DOT) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Polkadot",
+        "DOT",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 159,
+      "id": "profit-polygon",
+      "title": "Polygon profit calculator",
+      "href": "profit-polygon.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Polygon (MATIC) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Polygon",
+        "MATIC",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 160,
+      "id": "profit-chainlink",
+      "title": "Chainlink profit calculator",
+      "href": "profit-chainlink.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Chainlink (LINK) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Chainlink",
+        "LINK",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    },
+    {
+      "position": 161,
+      "id": "profit-tron",
+      "title": "Tron profit calculator",
+      "href": "profit-tron.html",
+      "type": "crypto",
+      "category": "Trading, forex & crypto",
+      "categoryId": "trading",
+      "description": "Work out your Tron (TRX) profit or loss in USD, including fees, return percentage and break-even price.",
+      "tags": [
+        "Tron",
+        "TRX",
+        "profit",
+        "crypto",
+        "break-even",
+        "fees",
+        "roi"
+      ],
+      "family": "crypto-profit",
+      "parent": "profit.html",
+      "formula": null,
+      "inputs": null
+    }
+  ]
+}

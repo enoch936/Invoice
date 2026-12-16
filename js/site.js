@@ -197,6 +197,57 @@ if (nav) {
   drawer.addEventListener("click", (e) => { if (e.target.closest("a")) setDrawer(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !drawer.hidden) { setDrawer(false); burger.focus(); } });
 }
+
+// Global workspace actions for every registered tool page.
+const currentTool = toolByHref(here);
+if (currentTool) {
+  const intro = document.querySelector(".page-intro");
+  const home = here === "index.html";
+  if (intro && !home) {
+    const favoriteKey = "parchxa.favorites.v1";
+    const recentKey = "parchxa.tools.recent.v1";
+    const readJSON = (key, fallback) => {
+      try {
+        const value = JSON.parse(localStorage.getItem(key) || "null");
+        return Array.isArray(value) ? value : fallback;
+      } catch { return fallback; }
+    };
+
+    const recent = readJSON(recentKey, []).filter((href) => href !== currentTool.href);
+    try { localStorage.setItem(recentKey, JSON.stringify([currentTool.href, ...recent].slice(0, 12))); } catch {}
+
+    const toolbar = el("div", { class: "workspace-actions", "aria-label": "Tool actions" });
+    const favorite = el("button", { type: "button", class: "workspace-action", text: "☆ Favorite" });
+    const syncFavorite = () => {
+      const active = readJSON(favoriteKey, []).includes(currentTool.href);
+      favorite.textContent = active ? "★ Favorited" : "☆ Favorite";
+      favorite.setAttribute("aria-pressed", String(active));
+    };
+    favorite.addEventListener("click", () => {
+      const favorites = readJSON(favoriteKey, []);
+      const next = favorites.includes(currentTool.href)
+        ? favorites.filter((href) => href !== currentTool.href)
+        : [currentTool.href, ...favorites].slice(0, 30);
+      try { localStorage.setItem(favoriteKey, JSON.stringify(next)); } catch {}
+      syncFavorite();
+      toast(next.includes(currentTool.href) ? "Added to favorites" : "Removed from favorites");
+    });
+    const share = el("button", { type: "button", class: "workspace-action", text: "Share" });
+    share.addEventListener("click", async () => {
+      const data = { title: currentTool.title, text: `${currentTool.title} — PARCHXA Toolkit`, url: location.href };
+      try {
+        if (navigator.share) await navigator.share(data);
+        else if (navigator.clipboard) await navigator.clipboard.writeText(location.href);
+        else return;
+        toast("Link ready to share");
+      } catch {}
+    });
+    toolbar.append(favorite, share);
+    syncFavorite();
+    intro.append(toolbar);
+  }
+}
+
 // A keyboard/deep-link entry point for the command palette in the header.
 if (SITE.features.commandPalette) {
   const slot = nav || document.querySelector(".site-header");

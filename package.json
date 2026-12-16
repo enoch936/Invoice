@@ -19,6 +19,7 @@
     "head": "node tools/apply-head.mjs",
     "ogimage": "node tools/og-image.mjs",
     "ogmeta": "node tools/apply-og.mjs",
+    "inventory": "node tools/export-inventory.mjs",
     "verify": "node tools/verify.mjs",
     "serve": "node tools/serve.mjs"
   }

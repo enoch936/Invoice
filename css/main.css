@@ -1150,3 +1150,306 @@ html.drawer-open { overflow: hidden; }
   body { background: #fff; color: #000; }
   .text-gradient { background: none; -webkit-text-fill-color: initial; color: var(--accent); }
 }
+
+/* ---------------------------------------------------------------- workspace refresh */
+:root {
+  --bg: #f7f8fa;
+  --panel: #ffffff;
+  --panel2: #f1f3f6;
+  --line: #e2e6ec;
+  --line-strong: #ccd3dc;
+  --text: #17202f;
+  --muted: #667085;
+  --accent: #315efb;
+  --accent2: #315efb;
+  --blue: #315efb;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --radius: 12px;
+  --shadow: 0 18px 44px rgba(23, 32, 47, 0.08);
+  --shadow-card: 0 8px 24px rgba(23, 32, 47, 0.06);
+  --card: #ffffff;
+  --grad-accent: linear-gradient(135deg, #315efb, #315efb);
+}
+
+[data-theme="dark"] {
+  --bg: #0b0d12;
+  --panel: #11151c;
+  --panel2: #171b23;
+  --line: #252b36;
+  --line-strong: #353d4a;
+  --text: #f3f5f7;
+  --muted: #a2aabd;
+  --accent: #7892ff;
+  --accent2: #7892ff;
+  --blue: #7892ff;
+  --header-bg: rgba(11, 13, 18, 0.94);
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.18);
+  --card: #11151c;
+  --grad-accent: linear-gradient(135deg, #7892ff, #7892ff);
+}
+
+body {
+  background: var(--bg);
+}
+
+[data-theme="dark"] body {
+  background: var(--bg);
+}
+
+.site-header {
+  border-bottom-color: var(--line);
+  box-shadow: none;
+}
+
+.brand-mark {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.page-main {
+  max-width: 1160px;
+  padding-top: 38px;
+}
+
+.page-intro {
+  position: relative;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 26px;
+}
+
+.workspace-actions {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  display: flex;
+  gap: 8px;
+}
+
+.workspace-action {
+  min-height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--muted);
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.workspace-action:hover,
+.workspace-action[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--accent-ring);
+  background: var(--accent-weak);
+}
+
+.calculator-card,
+.editor-panel,
+.preview-panel,
+.result-panel,
+.notice,
+.dir-card,
+.tool-card,
+.product-card,
+.aff-card,
+.draft-row,
+.stat {
+  border-radius: 10px;
+  box-shadow: none;
+  background: var(--panel);
+}
+
+.editor-panel,
+.calculator-card,
+.preview-panel {
+  border-color: var(--line);
+}
+
+.dir-card,
+.tool-card {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  padding: 18px 4px;
+}
+
+.dir-card:hover,
+.tool-card:hover {
+  transform: none;
+  border-bottom-color: var(--accent);
+  box-shadow: none;
+}
+
+.calc-app {
+  gap: 16px;
+}
+
+.calc-workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.86fr) minmax(320px, 1.14fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.calc-output {
+  min-width: 0;
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+
+.calc-result {
+  margin-top: 0;
+  padding: 22px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--panel2);
+}
+
+.calc-primary strong,
+.result-panel strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.data-table th,
+.data-table td,
+.invoice-table th,
+.invoice-table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-search {
+  background: var(--panel2);
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.nav-search:focus-within {
+  border-color: var(--accent);
+  background: var(--panel);
+}
+
+.nav-drawer {
+  border-radius: 0;
+  box-shadow: var(--shadow);
+}
+
+.tool-grid {
+  border-top: 1px solid var(--line);
+}
+
+.cat-tile {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.cat-tile:hover {
+  background: var(--panel);
+  transform: none;
+}
+
+.hero {
+  padding-top: clamp(46px, 7vw, 88px);
+  padding-bottom: clamp(38px, 6vw, 72px);
+}
+
+.hero-sheet,
+.story-doc {
+  box-shadow: 0 14px 38px rgba(23, 32, 47, 0.10);
+  border-color: var(--line);
+  border-radius: 10px;
+}
+
+.text-gradient {
+  background: none;
+  -webkit-text-fill-color: initial;
+  color: var(--text);
+}
+
+.button {
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.button-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.workspace-shelf {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.workspace-shelf-group h2 {
+  margin: 0 0 8px;
+  font: 700 12px Manrope, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.workspace-shelf-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.workspace-shelf-links a {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.workspace-shelf-links a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .calc-workspace {
+    grid-template-columns: 1fr;
+  }
+  .calc-output {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .workspace-actions {
+    position: static;
+    margin-top: 18px;
+  }
+  .page-intro {
+    padding-bottom: 18px;
+  }
+}
+
+@media (max-width: 620px) {
+  .page-main {
+    padding-top: 22px;
+  }
+  .workspace-actions {
+    width: 100%;
+  }
+  .workspace-action {
+    flex: 1;
+  }
+  .dir-card,
+  .tool-card {
+    padding: 16px 2px;
+  }
+  .workspace-shelf {
+    grid-template-columns: 1fr;
+  }
+}

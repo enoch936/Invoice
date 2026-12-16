@@ -74,7 +74,7 @@ export function getCalculator(slug) {
 
 /** All calculators in a category, in catalog order. */
 export function calculatorsInCategory(categoryId) {
-  return CALCULATORS.filter((c) => c.category === category);
+  return CALCULATORS.filter((c) => c.category === categoryId);
 }
 
 /** Category metadata by id. */

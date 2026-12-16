@@ -202,7 +202,7 @@ function render(root, calc) {
   const schedule = () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; compute(); }); };
   for (const control of fields.values()) { control.addEventListener("input", schedule); control.addEventListener("change", schedule); }
 
-  const app = el("div", { class: "calc-app" }, inputsWrap, resultBox, actions);
+  const app = el("div", { class: "calc-app" }, el("div", { class: "calc-workspace" }, inputsWrap, el("div", { class: "calc-output" }, resultBox, actions)));
   root.replaceChildren(app);
   compute();
 }

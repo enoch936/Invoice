@@ -4,7 +4,7 @@
 // live search + category filtering over the full registry (js/registry.js). If anything goes wrong
 // the static cards remain visible and clickable — the page degrades gracefully.
 
-import { featuredTools, popularTools, tools, searchTools, counts, getCategory } from "./registry.js";
+import { featuredTools, popularTools, tools, searchTools, counts, getCategory, toolByHref } from "./registry.js";
 import { iconSvg, hydrateIcons } from "./icons.js";
 
 const ICONS = {
@@ -53,6 +53,37 @@ export function initHomeTools() {
     if (n) node.textContent = `${n} tool${n === 1 ? "" : "s"}`;
   });
   document.querySelectorAll("[data-home-total]").forEach((node) => { node.textContent = String(stat.total); });
+
+  const favoriteKey = "parchxa.favorites.v1";
+  const recentKey = "parchxa.tools.recent.v1";
+  const readList = (key) => {
+    try {
+      const value = JSON.parse(localStorage.getItem(key) || "[]");
+      return Array.isArray(value) ? value : [];
+    } catch { return []; }
+  };
+  const favorites = readList(favoriteKey).map(toolByHref).filter(Boolean).slice(0, 6);
+  const recent = readList(recentKey).map(toolByHref).filter(Boolean).slice(0, 6);
+  if (favorites.length || recent.length) {
+    const shelf = el("section", { class: "workspace-shelf container", "aria-label": "Your tools" });
+    const groups = [
+      ["Favorites", favorites],
+      ["Recently used", recent],
+    ];
+    for (const [label, list] of groups) {
+      if (!list.length) continue;
+      const group = el("div", { class: "workspace-shelf-group" });
+      group.append(el("h2", { text: label }));
+      const links = el("div", { class: "workspace-shelf-links" });
+      for (const tool of list) {
+        links.append(el("a", { href: tool.href, text: tool.title }));
+      }
+      group.append(links);
+      shelf.append(group);
+    }
+    const toolsSection = document.querySelector("#tools");
+    if (toolsSection) toolsSection.before(shelf);
+  }
 
   if (!results) {
     // Static fallback: filter the pre-rendered cards in place.
