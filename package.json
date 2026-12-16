@@ -21,6 +21,7 @@
     "ogmeta": "node tools/apply-og.mjs",
     "inventory": "node tools/export-inventory.mjs",
     "verify": "node tools/verify.mjs",
-    "serve": "node tools/serve.mjs"
+    "serve": "node tools/serve.mjs",
+    "test:browser": "node tests/browser-smoke.mjs"
   }
 }
